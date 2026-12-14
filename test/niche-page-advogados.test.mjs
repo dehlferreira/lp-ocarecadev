@@ -7,7 +7,7 @@ const pagePath = 'src/pages/landing-page-para-advogados.astro';
 
 test('advogados page has its own title, h1 and WhatsApp message (SPEC-022)', () => {
   const page = read(pagePath);
-  assert.match(page, /title="Landing Page para Advogados \| Site para Escritório de Advocacia \| OCARECADEV"/);
+  assert.match(page, /title="Landing Page para Advogados dentro das Regras da OAB \| OCARECADEV"/);
   assert.doesNotMatch(page, /<h1[\s>]/);
   assert.match(page, /<Fragment slot="title">[\s\S]*advogados[\s\S]*<\/Fragment>/);
   assert.match(page, /Olá! Vi a página de landing page para advogados e quero um orçamento\./);
