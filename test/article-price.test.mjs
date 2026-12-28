@@ -6,7 +6,7 @@ const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf
 
 test('price article has its own title, OG image and WhatsApp message (SPEC-020)', () => {
   const page = read('src/pages/quanto-custa-um-site.astro');
-  assert.match(page, /title="Quanto custa um site em 2026\? Preços reais e o que muda o valor \| OCARECADEV"/);
+  assert.match(page, /title="Quanto Custa um Site\? Preço de Site a partir de R\$ 597 \| OCARECADEV"/);
   assert.match(page, /ogImagePath="\/images\/og-quanto-custa-um-site\.jpg"/);
   assert.match(page, /Olá! Li o artigo sobre quanto custa um site e quero um orçamento\./);
   assert.match(page, /faqItems=\{faqItems\}/);
